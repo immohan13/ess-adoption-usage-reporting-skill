@@ -125,4 +125,4 @@ This skill follows three non-negotiable rules:
 
 ## License
 
-MIT. See `SKILL.md` frontmatter.
+Licensed under the [MIT License](LICENSE).
